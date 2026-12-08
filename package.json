@@ -1,0 +1,15 @@
+{
+  "name": "llms-from-sitemap",
+  "version": "1.1.1",
+  "description": "Generate an llms.txt file for any website from its sitemap. Zero dependencies.",
+  "type": "module",
+  "main": "src/index.js",
+  "bin": { "llms-from-sitemap": "bin/cli.js" },
+  "files": ["src", "bin"],
+  "scripts": { "test": "node --test" },
+  "engines": { "node": ">=18" },
+  "keywords": ["llms.txt", "sitemap", "seo", "ai", "cli"],
+  "author": "CONECTAMANNY",
+  "license": "MIT",
+  "repository": { "type": "git", "url": "git+https://github.com/CONECTAMANNY/llms-from-sitemap.git" }
+}
